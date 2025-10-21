@@ -1,0 +1,256 @@
+        *{
+             margin: 0px;
+            padding:0px;
+            font-family: Assistant, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+            box-sizing: border-box;  
+        }
+        header{
+            display: flex;
+            background-color: white;
+            height:80px;
+            background-color: rgb(255, 255, 255);
+            justify-content: space-between;
+            align-items:center ;
+            border-bottom: 1px solid #b6b1b1;
+            
+        }
+        .myntralogo{
+            width: 53px;
+            height:36px;
+            
+        }
+        .logo_container{
+            margin-left: 4%;
+        }
+        .actionbar{
+            margin-right: 4%;
+        }
+        .navbar{
+            display: flex;
+            min-width: 500px;
+            justify-content: space-evenly;
+        }
+.navbar a{
+             text-decoration: none;
+             font-size: 14px;
+             letter-spacing: .3px;
+             color: #282c3f;
+             text-transform: uppercase;
+             font-weight: 700;
+             padding: 29px 0;
+             
+             
+         }  
+         .navbar a:hover{
+            border-bottom: 3px solid #f54e77;
+         } 
+         .st{
+            position: relative;
+            bottom: 3px;
+         }
+
+         .searchbar{
+             display: flex;
+             height: 40px;
+             min-width:  200px;
+             width: 30%;
+            align-items: center;
+            justify-content: space-evenly;
+
+         }
+        .search_icon{
+            height: 20px;
+            padding: 10px;
+            box-sizing: content-box;
+            background-color: #f5f5f6;
+            color: #282c3f;
+            font-weight: 300;
+            border-radius: 3px;
+            border-radius: 4px 0px 0px 4px;
+
+        }
+        .search_input{
+            color: #696e79;
+            background: #f5f5f6;
+            flex-grow: 1;
+            height: 40px;
+            border: 0;
+            border-radius: 0px 4px 4px 0px;
+
+        }
+     .actionbar{
+        display: flex;
+        min-width: 200px;
+        justify-content:  space-between;
+     }
+     .actioncontainer{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+     }
+     
+     .bannerimage{
+        width: 100%;
+     }
+     .banner_container{
+        margin: 40px 0;
+     }
+     .category_heading
+     {
+        text-transform: uppercase;
+        color:#3e4152;
+        letter-spacing: .15em;
+        font-size: 1.8em;
+        margin:50px 0 10px 30px;
+        max-height: 5cm;
+        font-weight: 700;
+     }
+    .category_items{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+    }
+    .saleitem{
+        width:250px ;
+    }
+    .footercontainer{
+        background-color: #fafbfc;
+        padding: 30px 0 0 40px;
+        display: flex;
+        
+justify-content: space-evenly;
+    }
+    .footercolumn{
+        display: flex;
+        flex-direction: column;
+        
+    }
+
+
+    .footercolumn a{
+        color: #696b79;
+        font-size: 15px;
+        text-decoration: none;
+        padding-bottom: 5px;
+    }
+    .footerheader{
+        color: #282c3f;
+        font-size: 14px;
+        margin-bottom: 25px;
+    }
+    .copyright{
+        text-align: center;
+        font-size:15px ;
+        color: #696b79;
+        padding: 15px;
+    }
+
+
+    .items-container{
+        width:80%;
+       margin:50px 10%;
+       display: flex;
+       flex-wrap: wrap;
+       justify-content: space-evenly;
+      
+    }
+
+    .item-container{
+        margin: 20px;
+        width:250px;
+    }
+
+    .item-image{
+        width:100%;
+    }
+
+
+    .rating{
+        font-size: 12px;
+        font-weight: 700;
+    }
+
+
+.companyname{
+    margin-top: 15px;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1;
+    color: #282c3f;
+    margin-bottom: 6px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.itemname{
+color: #535766;
+    font-size: 14px;
+    line-height: 1;
+    margin-bottom: 0;
+    margin-top: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-weight: 400;
+    display: block;
+}
+.price{
+    font-size: 14px;
+    line-height: 15px;
+    color: #282c3f;
+    white-space: nowrap;
+    margin-top: 15px;
+}
+.current-price{
+        font-size: 14px;
+    font-weight: 700;
+    color: #282c3f;
+
+}
+.orginal-price{
+    text-decoration: line-through;
+    color: #7e818c;
+    font-weight: 400;
+    margin-left: 5px;
+    font-size: 12px;
+}
+.discount{
+color: #ff905a;
+    font-weight: 400;
+    font-size: 12px;
+    margin-left: 5px;
+}
+.btn-add-bag{
+    margin-top: 8px;
+    font-size: 18px;
+    width:100%;
+    background-color: rgb(154, 53, 70);
+    border: none;
+    padding: 5px 15px;
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+}
+.actionname a{
+    text-decoration: none;
+    color: #282c3f;
+}
+.bag-count{
+   white-space: nowrap;
+    text-align: center;
+    line-height: 18px;
+    padding: 0 6px;
+    height: 18px;
+    background: #ff3f6c;
+    position: relative;
+    top: -50px !important;
+    border-radius: 50%;
+    font-size: 12px;
+    color: #fff;
+    left: 13px;
+    top: -2px;
+    font-weight: 700;
+}
+
+
